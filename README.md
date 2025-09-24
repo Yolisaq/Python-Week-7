@@ -50,12 +50,12 @@ This project demonstrates data analysis and visualization using the **IRIS datas
 - 🌺 **Scatter Plot:** Sepal length vs petal length, color-coded by species.  
   ![Scatter Plot](gifs/scatter_plot.gif)  
 
-> 💡 *Replace `gifs/*.gif` with your actual GIF file paths or GitHub-hosted URLs.*
+> 💡 *Replace [`gifs/*.gif`](https://github.com/Yolisaq/Python-Week-7.git) with your actual GIF file paths or GitHub-hosted URLs.*
 
 ---
 
 ## ⚙️ How to Run
-1. Ensure Python is installed (version 3.8+ recommended).
+1. Ensure Python is installed (version 3.8+ recommended)
 2. Install required libraries:
 ```bash
 pip install pandas matplotlib
